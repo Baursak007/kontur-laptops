@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="description" content="Страница магазина «Контур» не найдена.">
+<title>Страница не найдена — Контур</title>
+<!-- Для нестандартного пути публикации задайте значение с завершающим слэшем. -->
+<meta name="store-root" content="">
+<script>
+const configured = document.querySelector('meta[name="store-root"]').content;
+const first = location.pathname.split('/')[1];
+const project = location.hostname.endsWith('.github.io') && first && !first.includes('.');
+const base = document.createElement('base');
+base.href = configured || (project ? '/' + first + '/' : '/');
+document.head.append(base);
+try {
+  const theme = localStorage.getItem('kontur.theme');
+  if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+} catch {}
+</script>
+<link rel="icon" href="assets/svg/favicon.svg"><link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/sections.css"></head>
+<body><main class="wrap info-page"><article><p>Контур · 404</p><h1>Страница не найдена</h1><p>Возможно, в ссылке ошибка. Откройте каталог и найдите ноутбук по названию или артикулу.</p><a class="primary" href="catalog.html">Открыть каталог</a></article></main></body></html>

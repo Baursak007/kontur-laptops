@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Каталог ноутбуков — Контур, Астана</title><meta name="description" content="Подберите ноутбук для учёбы, работы, игр или монтажа в Астане.">
+<meta property="og:title" content="Каталог ноутбуков — Контур, Астана"><meta property="og:type" content="website"><meta property="og:description" content="Ноутбуки для ваших задач в Астане.">
+<link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./css/main.css"><script>
+try { const theme = localStorage.getItem('kontur.theme'); if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme; } catch {}
+</script><script type="module" src="./js/app.js"></script><link rel="stylesheet" href="./css/catalog.css"><script type="module" src="./js/pages/catalog.js"></script><link rel="stylesheet" href="./css/shop.css"><link rel="stylesheet" href="./css/sections.css"></head>
+<body><a class="skip" href="#main">К содержимому</a>
+<header id="top"><div class="bar wrap"><a class="brand" href="./index.html"><img src="./assets/svg/favicon.svg" width="36" height="36" alt=""><span data-brand>Контур</span></a>
+<div class="dropdown"><button class="catalog" id="menuButton" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span>Категории</span></button><nav id="menu" aria-label="Категории ноутбуков" hidden></nav></div>
+<div class="utilities"><span class="city"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>Астана</span><button id="theme" class="iconbtn" aria-label="Тёмная тема" aria-pressed="false"></button></div></div><nav class="shop-nav wrap" aria-label="Покупки"><a href="./compare.html">Сравнение <b data-count="compare">0</b></a><a href="./favorites.html">Избранное <b data-count="favorite">0</b></a><a href="./cart.html">Корзина <b data-count="cart">0</b></a></nav></header>
+<main class="wrap catalogue" id="main">
+<a class="back-home" href="./index.html">Главная</a> <span aria-hidden="true">/</span> <span>Каталог</span>
+<h1>Каталог ноутбуков</h1>
+<form id="controls" role="search">
+<div class="searchbox">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+<label class="sr" for="query">Поиск по модели, артикулу или характеристикам</label>
+<input type="search" id="query" name="q" placeholder="Модель, артикул или характеристики" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions">
+<ul id="suggestions" role="listbox" aria-label="Подходящие модели" hidden></ul></div>
+<div class="layout">
+<details id="filters" class="filters"><summary>Фильтры</summary><div class="filter-body">
+<fieldset><legend>Цена, ₸</legend><div class="range"><label>От<input type="number" name="min" min="0" step="1" inputmode="numeric" placeholder="Любая"></label><label>До<input type="number" name="max" min="0" step="1" inputmode="numeric" placeholder="Любая"></label></div></fieldset>
+<div id="facets"></div><button type="button" class="clear">Сбросить фильтры</button></div></details>
+<section class="results" aria-label="Результаты подбора"><div class="tools"><p role="status" id="total">Загружаем каталог…</p>
+<label>Сортировка <select name="sort"><option value="">По умолчанию</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option><option value="discount">По размеру скидки</option></select></label></div>
+<div id="cards" class="cards" aria-busy="true"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+<div id="message" hidden></div><nav class="pages" aria-label="Страницы каталога" id="pages"></nav></section>
+</div></form><noscript>Для загрузки каталога включите JavaScript.</noscript></main>
+<footer class="wrap site-footer"><div><strong data-brand>Контур</strong><p>Астана · Казахстан</p></div><nav aria-label="О магазине"><a href="./about.html">О нас</a><a href="./delivery.html">Доставка и оплата</a><a href="./warranty.html">Гарантия</a><a href="./contacts.html">Контакты</a><a href="./faq.html">Частые вопросы</a></nav></footer>
+
+</body></html>

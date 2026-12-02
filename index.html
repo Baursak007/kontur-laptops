@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контур — ноутбуки в Астане</title><meta name="description" content="Подберите ноутбук для учёбы, работы, игр или монтажа в Астане.">
+<meta property="og:title" content="Контур — ноутбуки в Астане"><meta property="og:type" content="website"><meta property="og:description" content="Ноутбуки для ваших задач в Астане.">
+<link rel="icon" href="./assets/svg/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./css/main.css"><script>
+try { const theme = localStorage.getItem('kontur.theme'); if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme; } catch {}
+</script><script type="module" src="./js/app.js"></script><link rel="stylesheet" href="./css/shop.css"><link rel="stylesheet" href="./css/catalog.css"><script type="module" src="./js/pages/home.js"></script><link rel="stylesheet" href="./css/sections.css"></head>
+<body><a class="skip" href="#main">К содержимому</a>
+<header id="top"><div class="bar wrap"><a class="brand" href="./index.html"><img src="./assets/svg/favicon.svg" width="36" height="36" alt=""><span data-brand>Контур</span></a>
+<div class="dropdown"><button class="catalog" id="menuButton" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span>Категории</span></button><nav id="menu" aria-label="Категории ноутбуков" hidden></nav></div>
+<div class="utilities"><span class="city"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>Астана</span><button id="theme" class="iconbtn" aria-label="Тёмная тема" aria-pressed="false"></button></div></div><nav class="shop-nav wrap" aria-label="Покупки"><a href="./compare.html">Сравнение <b data-count="compare">0</b></a><a href="./favorites.html">Избранное <b data-count="favorite">0</b></a><a href="./cart.html">Корзина <b data-count="cart">0</b></a></nav></header>
+<main class="wrap" id="main"><section class="hero"><div class="hero-copy"><h1>Ноутбук под<br>ваши задачи<span>.</span></h1><p>Для учёбы, работы и игр в Астане.<br>Начните с того, что важно вам.</p><a class="primary" href="./catalog.html">Открыть каталог</a> <a class="hero-finder" href="#finder">Подобрать за 3 вопроса</a></div><div class="art"><img src="./assets/svg/laptop.svg" alt="Иллюстрация серебристого ноутбука с сиреневыми волнами на экране" width="640" height="440"></div></section>
+<section id="categories" aria-labelledby="categories-title"><h2 id="categories-title" tabindex="-1">Категории ноутбуков</h2><div class="grid" id="tiles"></div></section><section class="finder" id="finder" aria-labelledby="find-heading">
+<div><h2 id="find-heading">Подберём ноутбук<br>за три вопроса</h2><p>Выберите, для чего нужен ноутбук, сколько готовы потратить и какой экран вам удобен.</p></div>
+<form action="./catalog.html" method="get" id="finder-form">
+<label>Для каких задач?<select name="category"><option value="">Любые задачи</option><option value="work">Работа и учёба</option><option value="gaming">Игры</option><option value="creative">Дизайн и монтаж</option><option value="ultra">Работа в поездках</option><option value="mac">Работа в macOS</option></select></label>
+<label>Какой бюджет?<select name="max"><option value="">Без ограничения</option><option value="320000">До 320 000 ₸</option><option value="500000">До 500 000 ₸</option><option value="800000">До 800 000 ₸</option><option value="1200000">До 1 200 000 ₸</option></select></label>
+<label>Какой размер экрана?<select name="screenSize"><option value="">Любая диагональ</option></select></label>
+<button class="primary" type="submit">Показать ноутбуки</button><small id="finder-count" role="status"></small></form></section>
+<section class="collection"><h2>Хиты каталога</h2><p>Выбор «Контура» для учёбы, игр и поездок.</p><div class="cards" aria-busy="true" id="highlights"><div aria-hidden="true" class="skeleton"></div></div></section>
+<section class="collection"><h2>Ноутбуки со скидкой</h2><p>Три модели с наибольшей скидкой в процентах на дату проверки.</p><div class="cards" aria-busy="true" id="offers"><div aria-hidden="true" class="skeleton"></div></div></section>
+<section class="collection"><h2>Чем удобно выбирать у нас</h2><div class="benefits">
+<div><h3>Цена с датой проверки</h3><p>В карточке есть ссылка на источник, где можно сверить цену и конфигурацию.</p></div>
+<div><h3>Сравнение рядом</h3><p>Откройте до трёх ноутбуков в одной таблице. Различия выделены цветом.</p></div>
+<div><h3>Список под рукой</h3><p>Добавьте модели в избранное, чтобы вернуться к ним в этом браузере.</p></div>
+</div></section></main>
+<footer class="wrap site-footer"><div><strong data-brand>Контур</strong><p>Астана · Казахстан</p></div><nav aria-label="О магазине"><a href="./about.html">О нас</a><a href="./delivery.html">Доставка и оплата</a><a href="./warranty.html">Гарантия</a><a href="./contacts.html">Контакты</a><a href="./faq.html">Частые вопросы</a></nav></footer>
+
+</body></html>

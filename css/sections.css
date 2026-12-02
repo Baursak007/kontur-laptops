@@ -1,0 +1,60 @@
+.site-footer { align-items:flex-start; flex-wrap:wrap; }
+.site-footer strong { color:var(--text); font-size:1.15rem; }
+.site-footer nav { display:flex; flex-wrap:wrap; gap:var(--s2) var(--s5); }
+.site-footer a,.hero-finder { display:inline-flex; align-items:center; min-height:44px; }
+.site-footer a:hover,.hero-finder:hover { text-decoration:underline; }
+.hero-finder { color:var(--accent); font-weight:610; font-size:.94rem; padding-inline:var(--s2); }
+.finder { scroll-margin-top:9rem; display:grid; gap:var(--s5); background:var(--hero); color:var(--hero-ink); padding:clamp(1.5rem,4vw,3.5rem); border-radius:var(--radius); }
+.finder p { color:var(--hero-muted); margin-top:var(--s4); max-width:38ch; }
+.finder form,.finder label { display:grid; gap:var(--s2); align-content:start; }
+.finder form { gap:var(--s4); }
+.finder label { font-weight:570; }
+.finder select { font:inherit; color:var(--text); background:var(--surface); width:100%; min-width:0; min-height:44px; border:1px solid var(--line); padding:var(--s2); border-radius:9px; }
+.finder button { justify-self:start; }
+.collection { margin:var(--s8) 0; }
+.collection > p { margin-top:var(--s2); color:var(--muted); }
+.collection .cards,.benefits { margin-top:var(--s5); }
+.benefits { display:grid; gap:var(--s4); }
+.benefits div { padding:var(--s5); border:1px solid var(--line); background:var(--surface); border-radius:var(--radius); }
+.benefits h3 { margin:0 0 var(--s2); }
+.benefits p { color:var(--muted); }
+.info-page { padding-block:var(--s5) var(--s8); min-height:62vh; }
+.info-page article { max-width:48rem; margin-top:var(--s5); }
+.info-page h1 { font-size:clamp(2.3rem,5vw,4rem); margin-bottom:var(--s6); }
+.info-page h2 { margin:var(--s6) 0 var(--s2); font-size:1.4rem; }
+.info-page .intro { font-size:1.15rem; }
+.info-page article a:not(.primary) { color:var(--accent); text-decoration:underline; }
+.info-page .primary { margin-top:var(--s5); }
+.info-page details { border-bottom:1px solid var(--line); padding:var(--s3) 0; }
+.info-page summary { cursor:pointer; font-weight:620; padding-block:var(--s2); }
+.info-page details p { padding-block:var(--s2); }
+.drawer { position:fixed; inset:0 0 0 auto; margin:0; width:min(100%,28rem); max-width:100%; height:100%; max-height:100%; border-radius:0; padding:var(--s5); overflow-y:auto; }
+.drawer[open] { animation:drawer-in 220ms ease-out; }
+.drawer.closing { animation:drawer-out 180ms ease-in forwards; }
+.drawer-head { display:flex; justify-content:space-between; align-items:center; gap:var(--s3); }
+.drawer-items { display:grid; gap:var(--s4); padding-block:var(--s5); }
+.drawer-items ul { list-style:none; padding:0; margin:0; }
+.drawer-items li { display:grid; gap:var(--s1); padding:var(--s4) 0; border-bottom:1px solid var(--line); }
+.drawer-items small { color:var(--muted); }
+.drawer-items a:hover { text-decoration:underline; }
+.drawer-total { font-weight:650; }
+.drawer .primary { justify-self:start; }
+.drawer [hidden],.to-top[hidden] { display:none; }
+.to-top { position:fixed; bottom:var(--s4); right:var(--s4); z-index:2; box-shadow:0 3px 12px #21143b18; }
+:where(.finder select,.info-page summary):focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+@keyframes drawer-in { from { transform:translateX(100%); } to { transform:translateX(0); } }
+@keyframes drawer-out { to { transform:translateX(100%); } }
+@media(prefers-reduced-motion:no-preference) {
+  .arrive { animation:appear 220ms ease-out; }
+  .drawer-items[aria-busy=true] { animation:fade 240ms alternate infinite; }
+  .soft,.shop-actions button { transition:transform 180ms; }
+  @media(hover:hover) { .soft:hover,.shop-actions button:hover { transform:translateY(-2px); } }
+  .soft:active,.shop-actions button:active { transform:scale(.98); }
+}
+@media(min-width:48rem) {
+  .finder { grid-template-columns:1fr 1.1fr; align-items:start; }
+  .benefits { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(prefers-reduced-motion:reduce) { .drawer[open],.drawer.closing { animation:none; } }
+.finder button:disabled { cursor:wait; }
+@media(prefers-reduced-motion:no-preference) { .finder button[aria-busy=true] { animation:fade 220ms alternate infinite; } }
