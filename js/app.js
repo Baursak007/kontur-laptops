@@ -55,14 +55,14 @@ function menuLink(label, href, symbol, index) {
   menu.append(link);
 }
 menuLink('Весь каталог', './catalog.html', 'laptop', 0);
-categories.forEach(([id, label, description, symbol], index) => {
+categories.forEach(([id, label, , symbol], index) => {
   const href = './catalog.html?category=' + encodeURIComponent(id);
   menuLink(label, href, symbol, index + 1);
   if (!byId('tiles')) return;
   const tile = document.createElement('a');
   tile.className = 'tile';
   tile.href = href;
-  tile.innerHTML = '<span class="symbol">' + icon(symbol) + '</span><span><strong>' + label + '</strong><small>' + description + '</small></span>';
+  tile.innerHTML = '<span class="symbol">' + icon(symbol) + '</span><strong>' + label + '</strong>';
   byId('tiles').append(tile);
 });
 function syncHeader() {
@@ -72,6 +72,9 @@ function syncHeader() {
 syncHeader();
 window.addEventListener('scroll', syncHeader, { passive: true });
 
+document.querySelectorAll('.shop-nav a').forEach(link => {
+  if (new URL(link.href).pathname === location.pathname) link.setAttribute('aria-current', 'page');
+});
 installShopping();
 
 installDrawer();

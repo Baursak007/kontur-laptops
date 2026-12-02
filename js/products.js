@@ -24,11 +24,11 @@ export function productCard(p) {
   visual.href = productUrl(p);
   visual.setAttribute('aria-label', p.model);
   const img = element('img');
-  img.src = './assets/svg/laptop.svg';
+  img.src = './assets/svg/showroom.svg';
   img.alt = '';
   img.loading = 'lazy';
   img.width = 640;
-  img.height = 440;
+  img.height = 490;
   visual.append(img);
   if (discount(p)) visual.append(element('span', '−' + Math.round(discount(p) * 100) + '%', 'sale'));
   const body = element('div', null, 'product-body');

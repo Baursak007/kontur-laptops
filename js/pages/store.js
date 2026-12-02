@@ -52,8 +52,10 @@ function product() {
   document.querySelector('meta[property="og:title"]').content = document.title;
   const lead = element('section',null,'product-lead');
   const img = element('img');
-  img.src = './assets/svg/laptop.svg';
+  img.src = './assets/svg/showroom.svg';
   img.alt = 'Иллюстрация ноутбука';
+  img.width = 640;
+  img.height = 490;
   const offer = element('div',null,'offer');
   offer.append(link(categoryNames.get(p.category),'./catalog.html?category='+p.category),element('p','Артикул '+p.sku),element('strong',money(p.price)));
   if (p.oldPrice > p.price) offer.append(element('del',money(p.oldPrice)));

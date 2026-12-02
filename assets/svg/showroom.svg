@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" fill="none">
+  <defs>
+    <linearGradient id="display" x1="74" y1="57" x2="550" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08193a"/><stop offset="1" stop-color="#111e65"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="100" y1="375" x2="528" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163acb"/><stop offset=".56" stop-color="#4f7aff"/><stop offset="1" stop-color="#a8d1ff"/>
+    </linearGradient>
+    <linearGradient id="ribbon2" x1="224" y1="188" x2="540" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0d246d"/><stop offset="1" stop-color="#497fff"/>
+    </linearGradient>
+    <linearGradient id="case" x1="320" y1="368" x2="320" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e0e5ee"/><stop offset="1" stop-color="#6b7b97"/>
+    </linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#162752" stop-opacity=".34"/><stop offset="1" stop-color="#162752" stop-opacity="0"/></radialGradient>
+    <clipPath id="screen"><rect x="78" y="70" width="484" height="293" rx="8"/></clipPath>
+  </defs>
+  <ellipse cx="320" cy="423" rx="304" ry="32" fill="url(#shadow)"/>
+  <rect x="67" y="55" width="506" height="321" rx="19" fill="#111825" stroke="#8d98ac" stroke-width="2"/>
+  <g clip-path="url(#screen)">
+    <path fill="url(#display)" d="M78 70h484v293H78z"/>
+    <path d="M14 408C193 433 304 147 453 73c93-47 161-6 207 58-144-26-243 84-335 182-97 103-181 146-311 95Z" fill="url(#ribbon)"/>
+    <path d="M78 406c130 8 245-193 372-256 79-39 144-25 202 18-139-18-212 88-304 174C250 433 160 444 78 406Z" fill="url(#ribbon2)"/>
+    <path d="M107 392c144-9 246-225 369-267 70-24 108-12 144 7M153 391c132-31 227-210 341-244 50-15 85-12 121 0" stroke="#c4dfff" stroke-opacity=".55" stroke-width="1.4"/>
+    <path d="M287 380c102-34 164-123 248-148 46-14 78-11 129 6v165Z" fill="#192d84" opacity=".63"/>
+  </g>
+  <circle cx="320" cy="63" r="2.3" fill="#465168"/>
+  <path d="M67 374h506l49 23c5 2 4 9-2 10H20c-6-1-7-8-2-10l49-23Z" fill="url(#case)"/>
+  <path d="M18 398h604l-7 10c-3 4-9 6-16 6H41c-7 0-13-2-16-6l-7-10Z" fill="#8996ab"/>
+  <path d="M282 396h76l-5 5h-66l-5-5Z" fill="#596984"/>
+  <path d="M69 375h502" stroke="#141d31" stroke-width="2"/>
+</svg>

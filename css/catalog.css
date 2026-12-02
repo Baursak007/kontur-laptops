@@ -1,11 +1,12 @@
 .catalogue { padding-block: var(--s5) var(--s8); color: var(--muted); font-size: .9rem; }
 .back-home:hover { text-decoration: underline; }
-.catalogue h1 { margin: var(--s5) 0; font-size: clamp(2.2rem,5vw,4rem); color: var(--text); }
-.searchbox { position: relative; display: flex; align-items: center; gap: var(--s3); padding-inline: var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+.catalogue h1 { margin: var(--s4) 0 var(--s2); font-size: clamp(2.2rem,5vw,4rem); color: var(--text); }
+.catalog-intro { margin-bottom: var(--s5); font-size: 1rem; }
+.searchbox { position: relative; display: flex; align-items: center; gap: var(--s3); padding-inline: var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
 .searchbox:focus-within { border-color: var(--accent); }
 .searchbox input { flex: 1; width: 0; min-height: 52px; border: 0; background: transparent; font: inherit; color: var(--text); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-#suggestions { position: absolute; z-index: 2; top: 100%; left: 0; right: 0; list-style: none; margin: 3px 0 0; padding: var(--s2); border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: 0 10px 22px #1913271a; }
+#suggestions { position: absolute; z-index: 2; top: 100%; left: 0; right: 0; list-style: none; margin: 3px 0 0; padding: var(--s2); border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: 0 10px 22px var(--shadow); }
 #suggestions li { padding: var(--s2) var(--s3); border-radius: 8px; cursor: pointer; }
 #suggestions li:hover, #suggestions [aria-selected=true] { background: var(--pale); }
 #suggestions small { display: block; color: var(--accent); }
@@ -28,16 +29,18 @@ legend { color: var(--text); margin-bottom: var(--s2); }
 .tools select { width: auto; }
 #total { scroll-margin-top: 6rem; font-weight: 560; color: var(--text); }
 .cards { display: grid; gap: var(--s4); }
-.product { display: flex; flex-direction: column; overflow: hidden; }
-.product-art { position: relative; display: grid; place-items: center; background: var(--hero); min-height: 128px; }
-.product-art img { width: 90%; height: clamp(132px,14vw,184px); object-fit: contain; }
+.product { display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
+.product-art { position: relative; display: grid; place-items: center; background: var(--stage); min-height: 140px; margin: var(--s2) var(--s2) 0; border-radius: 10px; }
+.product-art img { width: 90%; height: clamp(144px,15vw,206px); object-fit: contain; transition: transform var(--speed); }
+.product-art:focus-visible { outline-offset: -3px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .product-art:hover img { transform: translateY(-3px); } }
 .sale { position: absolute; top: var(--s3); left: var(--s3); background: var(--button); border-radius: 7px; padding: 2px 7px; color: white; font-weight: 600; }
 .product-body { display: flex; flex: 1; flex-direction: column; gap: var(--s2); padding: var(--s4); }
-.product-body small { color: var(--accent); font-size: .8rem; }
+.product-body small { color: var(--accent); font-size: .85rem; font-weight: 600; }
 .product h2 { font-size: 1.02rem; line-height: 1.4; letter-spacing: -.025em; overflow-wrap: anywhere; color: var(--text); }
 .spec-line { font-size: .87rem; }
 .prices { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s2); padding-top: var(--s3); margin-top: auto; }
-.prices strong { font-size: 1.3rem; color: var(--text); letter-spacing: -.04em; }
+.prices strong { font-size: 1.42rem; color: var(--text); letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
 .pages { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s2); margin-top: var(--s5); }
 .pages a { display: grid; place-items: center; height: 44px; min-width: 44px; background: var(--surface); border-radius: 10px; border: 1px solid var(--line); }
 .pages a[aria-current] { background: var(--button); color: white; }
